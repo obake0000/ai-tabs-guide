@@ -31,13 +31,13 @@
 <p><a href="https://nodejs.org/en/download" rel="noopener" target="_blank">Node.js 公式の入手ページ ↗</a>で「LTS」「Windows」「x64」「Windows Installer (.msi)」を選びます。保存したファイルを開き、基本の設定のまま進めます。</p>
 <code>node --version</code>
 <p>「v」から始まる版の数字が出れば使えます。Gemini 版だけなら、この準備は不要です。</p>
-<h3>⑤ 公式 Codex ― Codex 版を使う方だけ</h3>
-<p>VS Code の左下の歯車から「プロファイル」を開き、標準のプロファイルを使います。<a href="https://marketplace.visualstudio.com/items?itemName=OpenAI.chatgpt" rel="noopener" target="_blank">OpenAI 公式の Codex 拡張ページ ↗</a>からインストールし、VS Code の Codex 画面でご自分の ChatGPT アカウントにログインします。</p>
+<h3>⑤ 公式 Codex ― 手動で入れる方だけ</h3>
+<p>「まとめて導入」ではこの手順を飛ばしてください。手動の場合は VS Code の左下の歯車から「プロファイル」を開き、標準のプロファイルを使います。<a href="https://marketplace.visualstudio.com/items?itemName=OpenAI.chatgpt" rel="noopener" target="_blank">OpenAI 公式の Codex 拡張ページ ↗</a>からインストールし、VS Code の Codex 画面でご自分の ChatGPT アカウントにログインします。</p>
 <code>code --list-extensions --show-versions | Select-String '^openai\.chatgpt@'</code>
 <p>このページのタブ用 ZIP が対応するのは <strong>openai.chatgpt@26.1209.32027 の Windows x64 版だけ</strong>です。公式拡張の最新版と一致するとは限りません。</p>
 <div class="notice"><strong>数字が違う・見つからないときは、Codex 用 ZIP の導入をここで止めてください。</strong>インストーラーも対応外の版や不明な変更を見つけると停止します。無理にファイルを書き換えたり、確認を飛ばしたりしないでください。公式 Codex はそのまま使えます。</div>
 <p>パソコンの種類が分からないときは、Windows の「設定」→「システム」→「バージョン情報」で「システムの種類」を確認します。このタブ用 ZIP は <strong>x64 用</strong>です。ARM ベースの PC では導入を止めてください。</p>
-<p>準備できたら、この折りたたみを閉じ、使いたい版の「パソコンに入れてみましょう」へ戻りましょう。</p>
+<p>準備できたら <a href="./#codex-setup">Codex のまとめて導入</a> または <a href="./#gemini-install">Gemini の導入</a> に戻りましょう。</p>
 </details>
 <div class="paths"><div class="path"><strong>Gemini</strong><span>Google の AI</span><a class="btn solid" href="#gemini-install">① 入れ方を見る</a><a class="btn" href="#gemini">② 使い方を見る</a><a href="#gemini-get">ZIP の保存と手順へ</a></div><div class="path"><strong>Codex（GPT）</strong><span>OpenAI の AI</span><a class="btn solid" href="#codex-install">① 入れ方を見る</a><a class="btn" href="#codex">② 使い方を見る</a><a href="#codex-get">ZIP の保存と手順へ</a></div></div>
 <p><a class="btn" href="#review">むぎに聞く　「自動審査」って何？</a></p><br/><details><summary>どちらを選べばいいか迷ったら</summary><p>どちらも、Windows の「Visual Studio Code」というソフトに機能を足す道具です。ブラウザーで開く ChatGPT や Gemini の画面は変わりません。初めての方は、先に動画だけご覧ください。</p></details></section></div>
