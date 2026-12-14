@@ -23,8 +23,8 @@
  <div><img src="mugi.svg" alt="むぎ"><h3>三角の再生ボタンを押してね。</h3><p>右上の星から、２つ目の相談を開きます。書きかけの文章に戻るところまで、一緒に試しましょう。</p><p>黄色い丸が押す場所です。途中で止めても、続きから見られます。</p><a href="#gemini-get">ダウンロードへ ↓</a></div></div>
  <div class="guide"><h3>始める前に</h3><p>VS Code 1.100 以上と Python 3.11 以上が必要です。Google Antigravity が使えるアカウントを用意してください。</p><div class="notice">Google のサービスを使うためのソフトも、設定の途中で入ります。同じ名前の拡張がすでにあるときは、上書きされます。</div>
  <details><summary>必要なソフトが入っているか調べる</summary><p>Windows のスタートで「PowerShell」と検索して開きます。次の行を１つずつコピーし、画面で Ctrl と V を一緒に押して貼り付け、Enter を押してください。</p><code>code --version</code><code>python --version</code><p>バージョンの数字が出るか確認します。エラーになる場合は、先に必要なソフトを準備してください。</p></details>
- <h3 id="gemini-get">パソコンに入れてみましょう</h3><p>Windows 64ビット（x64）専用・非公式版 1.4.0</p>
- <a class="btn solid" download href="gemini.zip">↓　Gemini 版を保存する（ZIP）</a>
+ <h3 id="gemini-get">パソコンに入れてみましょう</h3><p>Windows 64ビット（x64）専用・非公式版 1.4.1</p><p><b>むぎからのお知らせ</b>　星を押すと、画面を開きながら接続の準備が始まります。Enter を押したら、受付や順番待ちの表示を見てね。</p>
+ <a class="btn solid" download href="gemini.zip?v=141">↓　Gemini 版を保存する（ZIP）</a>
  <ol class="steps"><li>上のボタンを押して、パソコンに ZIP ファイルを保存します。</li><li>「ダウンロード」フォルダーで <b>gemini.zip</b> を右クリックします。</li><li>「すべて展開」を選び、次の画面で「展開」を押します。</li><li>開いたフォルダーに <b>install.py</b> があることを確認します。ファイル名の末尾が隠れていることもあります。</li><li>フォルダーの白い余白を右クリックして「ターミナルで開く」を選びます。</li><li>「PowerShell」と書かれた画面で、下の１行を貼り付けて Enter を押します。<code>python -X utf8 install.py</code></li><li>初めての方は、設定が終わったら次の１行も同じように実行します。画面に従い、ご自分の Google アカウントでログインします。<code>&amp; "$env:LOCALAPPDATA\GeminiTabs\bin\agy.exe" login</code></li><li>VS Code を開き直し、自分で作ったフォルダーを開きます。ファイルを開いて右上の星を押し、「新しい会話」が出たら完了です。</li></ol>
  <div class="hint"><img src="mugi.svg" alt=""><span>できましたか？　次は、<a href="#gemini">上の動画</a>を見ながら試してみましょう。</span></div>
  <h3>困ったときには</h3><details><summary>もう一度、操作を文字で読む</summary><p>ファイルを開き、右上の星か <b>Ctrl + Shift + A</b> で会話を開始。Enter で送信、Shift + Enter で改行します。左の星から「＋」を押すと、隣に次のタブが開きます。一覧で元の会話を選んで戻れます。</p><p>処理中にタブを閉じると接続が切れます。空のタブや未送信の下書きは、閉じる前に保存してください。</p></details><details><summary>履歴が見つからないとき</summary><p>同じ PC の同じ作業フォルダーで開きます。表示対象は Antigravity CLI の会話です。Gemini ウェブ版や Code Assist の履歴は統合されません。</p></details><details><summary>画面操作・動画添付の追加条件</summary><p>画面操作にはユーザー用の標準パスに入れた Python 3.11〜3.14 と Pillow、pywin32 が必要です。動画処理の確認環境は WinGet 版 Gyan FFmpeg です。画面共有時は対象のウィンドウと映り込みを確認してください。</p></details><details><summary>削除するには</summary><p>展開先で実行し、VS Code を開き直します。Google の CLI、ログイン状態、保存済みの履歴は残ります。</p><code>python -X utf8 install.py --restore</code></details>
@@ -49,17 +49,17 @@
 <div class="hint"><img src="mugi.svg" alt=""><span>Gemini の「自動許可」とは違うよ。</span></div><p>Gemini 版の「自動許可」は、そのタブで確認待ちのものも含め、通常の許可要求に自動で「はい」と答えます。画面送信やマウス操作の確認は別に残ります。</p>
 <p><a href="https://learn.chatgpt.com/docs/sandboxing/auto-review">OpenAI の公式解説を読む（英語）↗</a></p>
 </div>
-<h3>始める前に</h3><p>VS Code の標準プロファイルで、公式の Codex にログインしてください。Python 3.10 以上と Node.js も必要です。</p><div class="notice">この道具は公式 Codex のファイルを書き換えます。動作を確認したのは VS Code 1.144.0 と Codex 26.1209.32027 です。他の版や、すでに変更している方は、ここで設定を止めてください。</div>
+<h3>始める前に</h3><p>VS Code の標準プロファイルで、公式の Codex にログインしてください。Python 3.10 以上と Node.js も必要です。</p><div class="notice">この道具は公式 Codex のファイルを書き換えます。動作を確認したのは VS Code 1.144.0 と Codex 26.1209.32027 です。対応するのはこの版の Codex だけです。別の版ではインストールを中止します。</div>
  <details><summary>必要なソフトが入っているか調べる</summary><p>Windows のスタートで「PowerShell」と検索して開きます。次の行を１つずつコピーし、画面で Ctrl と V を一緒に押して貼り付け、Enter を押してください。</p><code>code --version</code><code>python --version</code><code>node --version</code><p>バージョンの数字が出るか確認します。エラーになる場合は、先に必要なソフトを準備してください。</p></details>
- <h3 id="codex-get">パソコンに入れてみましょう</h3><p>Windows 64ビット（x64）専用・非公式版 1.0.1</p>
- <a class="btn solid" download href="codex.zip">↓　Codex（GPT） 版を保存する（ZIP）</a>
+ <h3 id="codex-get">パソコンに入れてみましょう</h3><p>Windows 64ビット（x64）専用・非公式版 1.1.0</p><p><b>むぎからのお知らせ</b>　右上のマークを押すと、画面の下に「Codex を開いています」と出ます。Enter で入力欄の枠が光るのは、キーを押した合図です。送信結果は会話欄で確認してね。</p><div class="notice"><b>まずは「通常」で試しましょう。</b> 入力欄の権限ボタンを押すと「通常」「自動審査」「デンジャラス（フルアクセス）」が選べます。最後の設定では、確認なしでファイルを変更したり、ネットに接続したりできます。インストールしても権限は変わりません。</div>
+ <a class="btn solid" download href="codex.zip?v=110">↓　Codex（GPT） 版を保存する（ZIP）</a>
  <ol class="steps"><li>上のボタンを押して、パソコンに ZIP ファイルを保存します。</li><li>「ダウンロード」フォルダーで <b>codex.zip</b> を右クリックします。</li><li>「すべて展開」を選び、次の画面で「展開」を押します。</li><li>作業を保存して、実行中の処理が終わるまで待ちます。</li><li>展開したフォルダーで <b>インストール.cmd</b> をダブルクリックします。元に戻すときにも使うので、このフォルダーは残してください。</li><li>VS Code の「ファイル」から「新しいウィンドウ」を開きます。ファイルを開いて右上の Codex マークを押し、新しい会話が出たら完了です。</li></ol>
  <div class="hint"><img src="mugi.svg" alt=""><span>できましたか？　次は、<a href="#codex">上の動画</a>を見ながら試してみましょう。</span></div>
- <h3>困ったときには</h3><details><summary>もう一度、操作を文字で読む</summary><p>ファイルを開いて右上の <b>Codex アイコン</b> を押すと新しい会話が開きます。左の「Codex チャット」で別の履歴を選ぶと隣のタブへ。同じ会話を選ぶと開いていたタブに戻ります。「＋」で追加、更新ボタンで一覧を読み直せます。</p><p>一覧には他のフォルダーの履歴も含まれます。画面共有の前に確認してください。</p></details><details><summary>更新後にボタンが消えたとき</summary><p>公式拡張の更新で変更が消える場合があります。対応版か確認し、適用でエラーが出た場合は手動で上書きせずに中止してください。<a href="https://github.com/obake0000/codex-tabs-vscode/releases/tag/v1.0.1">配布版の詳細</a></p></details><details><summary>変更内容と元に戻す方法</summary><p>package.json と out/extension.js を変更し、out/chat-list.js を追加します。元ファイルは %LOCALAPPDATA% 内の CodexTabs に版ごとに保存されます。展開先の「元に戻す.cmd」を実行し、ウィンドウを再読み込みしてください。</p></details>
+ <h3>困ったときには</h3><details><summary>もう一度、操作を文字で読む</summary><p>ファイルを開いて右上の <b>Codex アイコン</b> を押すと新しい会話が開きます。左の「Codex チャット」で別の履歴を選ぶと隣のタブへ。同じ会話を選ぶと開いていたタブに戻ります。「＋」で追加、更新ボタンで一覧を読み直せます。</p><p>一覧には他のフォルダーの履歴も含まれます。画面共有の前に確認してください。</p></details><details><summary>更新後にボタンが消えたとき</summary><p>公式拡張の更新で変更が消える場合があります。対応版か確認し、適用でエラーが出た場合は手動で上書きせずに中止してください。<a href="https://github.com/obake0000/codex-tabs-vscode/releases/tag/v1.1.0">配布版の詳細</a></p></details><details><summary>変更内容と元に戻す方法</summary><p>package.json と out/extension.js を変更し、out/chat-list.js を追加します。画面表示用のファイルも4つ更新します。元ファイルは %LOCALAPPDATA% 内の CodexTabs に版ごとに保存されます。展開先の「元に戻す.cmd」を実行し、ウィンドウを再読み込みしてください。</p></details>
  <p><a href="#choose">↑ どちらを使うか選び直す</a></p></div></section>
 </main>
 <footer><div>個人制作の非公式ツールです。Google、OpenAI、Microsoft の公式配布物ではありません。各サービスの利用条件・料金が適用されます。送信内容は利用先のサービスが処理します。機密情報を含めず、操作の許可は内容を確認してから行ってください。Gemini の「自動許可」は確認を省くため、初めは「通常」でお試しください。</div>
-<p><a href="https://antigravity.google/terms/">Google Antigravity 利用条件</a>　·　<a href="SHA256.txt">ZIP の照合用 SHA-256</a></p></footer>
+<p><a href="https://antigravity.google/terms/">Google Antigravity 利用条件</a>　·　<a href="SHA256.txt?v=110">ZIP の照合用 SHA-256</a></p></footer>
 <script>
 const size=document.querySelector('#size');function enlarge(on){document.documentElement.classList.toggle('big',on);size.setAttribute('aria-pressed',on);size.textContent=on?'元の大きさに戻す':'文字を大きく'}
 try{enlarge(localStorage.getItem('mugi-size')==='big')}catch{}
