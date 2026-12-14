@@ -20,20 +20,32 @@ section,details{border:1px solid var(--line);padding:1.15rem;border-radius:20px;
 kbd,code{font:inherit;font-weight:bold;background:#e7f2ee;border-radius:5px;padding:.1rem .32rem}.dl{background:#e5f5ed}
 ol{padding-left:1.4rem}li{margin:.55rem 0}summary{border:none;padding:.25rem}footer{padding-bottom:2rem}strong{color:#005d50}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.hero{display:block;padding-top:0}.hero img{float:right;width:73px;margin:0 0 .2rem .5rem}section,details{padding:.88rem}header{gap:.45rem}header button{font-size:.9rem;padding:.35rem .6rem}.actions{gap:.48rem}.actions>*{flex-basis:100%}body{line-height:1.65}.bar{font-size:.82rem}}
+
+.good63{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);align-items:center;gap:1.1rem;background:#eff8f4;border:2px solid #8ec8b1;border-radius:18px;overflow:hidden;margin:.8rem 0 1.05rem;color:#163c39}
+.good63 a.real63{display:block;position:relative;text-decoration:none;color:#004e43;line-height:1}
+.good63 img{width:100%;height:auto;display:block}
+.good63 .desc63{padding:.65rem 1rem .65rem 0;font-size:1rem;line-height:1.65}
+.good63 .desc63 h2,.good63 .desc63 h3{font-size:1.22rem;margin:.1rem 0 .25rem;line-height:1.45}
+.good63 .desc63 p{margin:.2rem 0}
+.good63 .name63{display:inline-block;font-size:1.08rem;background:#1f282f;color:#fff;padding:.16rem .55rem;border-radius:.4rem;font-weight:700}
+.good63 .name63 b{color:#ffdb78}
+.good63 .open63{display:inline-block;font-weight:bold;margin-top:.35rem;color:#005c50;text-decoration:underline;text-underline-offset:4px}
+.good63:target{outline:3px solid #eda435;outline-offset:2px}
+@media(max-width:790px){.good63{display:flex;flex-direction:column;gap:0;align-items:stretch}.good63 .desc63{padding:.2rem .78rem .8rem}.good63 .desc63 h2,.good63 .desc63 h3{font-size:1.1rem}.good63 a.real63{width:100%;max-width:500px;margin:auto}}
 </style></head>
 <body><header><a href="./#codex-setup">← 入れ方と動画</a><button id="size" aria-pressed="false">文字を大きく</button></header>
 <main>
-<div class="hero"><img src="mugi.svg" alt="案内役のむぎ"><div><div class="eyebrow">むぎと確認　｜　Windows</div>
+<div class="eyebrow">むぎと確認　｜　VS Code</div>
 <h1>Codex が 6.2 までしか出ないとき</h1>
-<p>まずは入れ直さずに、<strong>タブが開くか</strong>と<strong>6.3 が選べるか</strong>を順番に見よう。ブラウザ操作ができても、この２つは別に確認が必要だよ。</p></div></div>
+<figure class="good63" id="correct"><a class="real63" href="codex-screen.png" aria-label="正解画面を大きく見る" target="_blank" rel="noopener"><img width="960" height="676" src="codex-screen.png" alt="VS Code の上部に Codex タブ。入力欄の右下に GPT-6.3 Astra High と表示。黄色の枠が押す場所です。"/></a><figcaption class="desc63"><h2>正解画面　6.3 なら OK！</h2><div class="name63"><b>GPT-6.3 Astra</b> High</div><p>写真では <b>GPT-6.3 Astra</b> が選ばれています。<b>High（高）</b> と <b>Medium（中）</b> は考える量の違いです。どちらも 6.3 です。</p><p>普段は <strong>Medium（中）</strong> がおすすめ。変えるときは黄色い枠の表示を押します。</p><a class="open63" href="codex-screen.png" target="_blank" rel="noopener">画面を大きく見る ↗</a></figcaption></figure><p>この画面で分かるのは、選んだモデルです。実際に返事が来るかは②で、自作タブが入っているかは①で確かめよう。</p>
 <div class="actions"><a class="btn" href="#model">6.2しか出ない → ②</a><a class="btn solid" href="#check">確認ツールを使う → ③</a></div><section id="tabs"><h2><span class="num">1</span>タブは２枚開く？</h2>
 <p>自作版は公式 Codex に機能を足します。<strong>入れた後も、拡張一覧には公式の名前が出ます。</strong></p>
 <div class="grid"><div><p>VS Code でファイルを１つ開きます。</p><p>編集画面の<strong>右上の Codex アイコン</strong>を２回押します。１枚目は空のままで大丈夫です。</p><p>左の「Codex チャット」を開くと「チャット一覧」も見えます。</p><a href="tabs.html#codex">実際の画面を動画で見る →</a></div>
 <div class="demo"><p><b>練習用の図</b>　右上を２回押してみよう</p><div class="bar"><span class="tab">メモ</span><button id="new">Codex ＋</button></div><div class="empty" id="practice" aria-live="polite">ここは練習用です。パソコンの設定は変わりません。</div></div></div>
 <h3>本物の VS Code ではどうなった？</h3><div class="actions" id="tabs-choices">
 <button class="choice" data-answer="yes">タブが２枚並んだ</button><button class="choice" data-answer="no">並ばない・わからない</button></div><div class="answer" id="tabs-answer" aria-live="polite"></div></section>
-<section id="model"><h2><span class="num">2</span>入力欄の近くの「6.2」を押す</h2>
-<p>VS Code の Codex で<strong>新しい会話</strong>を開きます。今のモデル名を押すと、モデルの候補が出ます。</p>
+<section id="model"><h2><span class="num">2</span>入力欄の下のモデル名を押す</h2>
+<p>VS Code の Codex で<strong>新しい会話</strong>を開きます。今のモデル名を押すと、モデルの候補が出ます。<a href="#correct">正解画面を見る ↑</a></p>
 <div class="demo" aria-label="モデルの選び方の図"><div class="empty">メッセージを入力…<hr><b>GPT-6.2 Astra ▾</b>　← ここを押す</div>
 <p>一覧にあれば <strong>GPT-6.3 Astra</strong> を選び、考える量は <strong>Medium（中）</strong> がおすすめです。</p></div>
 <div class="actions" id="model-choices"><button class="choice" data-answer="ok">6.3 を選べた</button><button class="choice" data-answer="missing">6.2 しか出ない</button><button class="choice" data-answer="err">選べてもエラーになる</button></div>
