@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ブラウザが動かないときの確認方法｜むぎのパソコン教室</title>
+<meta name="description" content="いつもの Chrome と練習用 Edge の違いを、むぎと一緒に確認。音声付き動画と、商品を変更せずに5つの操作を試せる練習セットがあります。">
+<style>
+*{box-sizing:border-box}html{font:19px/1.8 'Yu Gothic UI',Meiryo,sans-serif;scroll-padding-top:1em}html.big{font-size:24px}body{margin:0;background:#fffefa;color:#183d37;overflow-wrap:anywhere}
+a{color:#006555;font-weight:700;text-underline-offset:.2em}button,summary,a.btn{cursor:pointer;font:inherit;font-weight:700;color:#07564b}
+button,.btn{background:white;border:2px solid #137262;border-radius:14px;display:inline-block;padding:.58em .92em;text-align:center;text-decoration:none;line-height:1.55}
+a.btn.go,button[aria-pressed=true],button:hover,.btn:hover{background:#07594f;color:white}
+:focus-visible{outline:4px solid #e88d1f;outline-offset:4px}
+header,main,footer{width:min(94%,1010px);margin:auto}header,header a,.row{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}header{justify-content:space-between;padding:.9rem 0;border-bottom:1px solid #cee2dc}header a{text-decoration:none}header img{width:52px}
+h1,h2,h3{line-height:1.45;margin:.3em 0 .55em;text-wrap:balance;letter-spacing:.01em}h1{font-size:clamp(1.75rem,4.3vw,2.5rem)}h2{font-size:1.6rem}h3{font-size:1.17rem}p{margin:.5em 0 .85em}small{font-size:.88em}
+.hero{display:flex;align-items:center;gap:3%;padding:1.55em 0 .5em}.hero img{width:17%}.eyebrow{font-size:.92em;color:#056451;font-weight:bold;letter-spacing:.06em}
+nav,.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1em}.choice{padding:1em 1.25em;background:#e4f5ec;border:2px solid #a2d2c3;border-radius:20px;text-decoration:none;color:#174e45;line-height:1.6}.choice:hover{border-color:#006354}.choice:last-child{background:#fff1ce;border-color:#e9ba62;color:#603f0b}.choice:last-child:hover{border-color:#8b4d00}.choice b{display:block;font-size:1.27em}.choice span{display:block;text-decoration:underline;text-underline-offset:.2em;margin-top:.4em}
+section{padding:1.75em 0;border-top:2px solid #d9e9e2;margin-top:1.5em}.movie{display:grid;grid-template-columns:1.65fr 1fr;gap:1.2em;align-items:center}video{width:100%;display:block;border-radius:15px;background:#053b34}.chapters{display:grid;gap:.45em}.chapters button{text-align:left;font-size:.94rem}
+.tip,.alert,details,.panel{padding:.9em 1.2em;border-radius:16px;background:#eaf7f1;margin:1em 0}.alert{background:#fff2d4;color:#643700}.panel,details{background:white;border:1px solid #b9d3ca}summary{padding:.3em 0}
+ol{list-style:none;counter-reset:step;padding:0;margin:1em 0}li{position:relative;counter-increment:step;padding:0 0 1.3em 3.05em}li:before{content:counter(step);position:absolute;left:0;top:0;background:#07594f;color:white;font-size:1.15em;border-radius:50%;width:1.85em;line-height:1.85;text-align:center;font-weight:bold}li:not(:last-child):after{content:'';position:absolute;left:1.02em;top:2.25em;bottom:.15em;border-left:3px dotted #a8cfc2}
+code{font-size:.94em;white-space:normal;overflow-wrap:anywhere}figure{margin:1em 0}figure img{width:100%;display:block;border:2px solid #c7dcd5;border-radius:16px}figcaption{font-weight:700;padding:.3em 0}.good{background:#07594f;color:white;font-weight:bold;text-align:center;padding:.9em;border-radius:14px;font-size:1.15em}
+footer{padding:0 0 3em}#copymsg{font-weight:bold}details p:last-child,.tip p:last-child{margin-bottom:0}
+@media(max-width:760px){header,main,footer{width:91%}.movie,nav,.pair{grid-template-columns:1fr;gap:.7em}.hero{display:block;position:relative}.hero img{float:right;width:23%;margin:0 0 .3em .4em}header img{display:none}header{font-size:.88rem;gap:.5em}h1{font-size:1.6rem}h2{font-size:1.36rem}.choice,.panel,.tip,.alert,details{padding:.8em}.choice b{font-size:1.14em}.choice span{margin-top:.2em}li{padding-left:2.6em}.btn{width:100%}li .btn{font-size:.94em}section{padding:1.2em 0;margin-top:1em}}
+</style></head><body>
+<header><a href="./"><img src="mugi.svg" alt="">← 拡張機能の入れ方</a><button id="size" aria-pressed="false">文字を大きく</button></header>
+<main>
+<div class="hero"><img src="mugi.svg" alt="案内役のむぎ"><div><div class="eyebrow">むぎのパソコン教室</div>
+<h1>ブラウザが動かないときは？</h1><p>むぎと一緒に、使いたい画面を選ぼう。<br>VS Code で GPT-6.3 が選べても、Chrome につながるかは別に確認します。</p></div></div>
+<nav aria-label="使いたい画面"><a class="choice" href="#chrome">開いているページを読んでほしい<b>いつもの Chrome</b><span>接続を確認する →</span></a><a class="choice" href="#edge">検索や画像の保存を試したい<b>練習用の Edge</b><span>５つの操作を試す →</span></a></nav>
+<p class="row"><a href="#movie">▶ 動画を見る</a><a href="#trouble">エラーが出た方へ</a><a href="#results">どこまで試せた？</a></p>
+<section id="movie"><h2>動画でいっしょに確認しよう</h2><div class="movie"><video controls playsinline preload="metadata" poster="browser.jpg" src="browser.mp4" aria-label="むぎのブラウザ動作確認"></video>
+<div class="chapters"><strong>音声・画面の説明付き　約２分</strong>
+<button data-s="0">▶ 0:00　画面の選び方</button><button data-s="9.2">▶ 0:09　Chrome の設定</button><button data-s="42.68">▶ 0:42　練習セットの入れ方</button><button data-s="71.2">▶ 1:11　５つの操作</button><button data-s="98.12">▶ 1:38　止めるとき</button></div></div>
+<p><a href="browser.mp4">動画だけを開く</a>　<small>案内音声は Irodori。設定の説明図と、練習用 Edge の実画面を使っています。</small></p>
+</section>
+<section id="chrome"><div class="eyebrow">いつもの Chrome</div><h2>今開いているページを読めるかな？</h2>
+<p>ここで確認するのは、パソコン版 ChatGPT から Chrome への接続です。Chrome の右側にチャットが出ても、VS Code から操作できるかはまだ分かりません。</p>
+<ol><li><h3>Chrome で練習ページを開く</h3><a class="btn" target="_blank" rel="noopener" href="practice.html">練習ページを開く ↗</a><p>「むぎの練習帳」が出たら、検索せずに開いたままにします。</p></li>
+<li><h3>パソコン版 ChatGPT の設定を開く</h3>「Computer Use」（コンピューターの操作）を選びます。</li>
+<li><h3>Chrome の横の文字を見る</h3><div class="tip"><b>Manage（管理）</b>　スイッチがオンか確認します。<br><b>Install（インストール）</b>　案内に沿って接続します。</div>練習ページを開いた Chrome と同じプロフィールで拡張機能を有効にしてください。</li>
+<li><h3>新しいチャットで「@Chrome」を選ぶ</h3>操作機能が使えるチャットで、次の文を送ります。
+<div class="panel" id="ask">Chrome で今開いている練習ページのタイトルだけを教えてください。入力やクリック、ほかのタブの操作はしないでください。</div><button id="copy">お願いの文をコピー</button> <span id="copymsg" role="status"></span></li>
+</ol><div class="tip"><b>答えが「むぎの練習帳」なら、タイトルが読めました。</b><br>VS Code でも使いたい方は、そちらの会話で Chrome の操作機能が選べる場合に限り、同じ確認をします。結果は別々に記録しましょう。</div>
+<a href="#trouble">接続できなかったら →</a>
+</section>
+<section id="edge"><div class="eyebrow">練習用の Edge　／　Windows 向け</div><h2>商品に触れず、５つの操作を試そう</h2>
+<p>いつもの Chrome はそのまま。練習セットが別の Edge を開き、入力から画像保存まで自動で進みます。AI へのログインは不要です。</p>
+<div class="tip"><b>用意するもの</b>　Microsoft Edge と Python 3.10 以上（おすすめは 3.12 または 3.13）。初回の準備にはインターネットを使います。<br><a href="https://www.python.org/downloads/windows/">Python の公式ダウンロード</a></div>
+<ol>
+<li><h3>パソコンに保存する</h3><a class="btn go" href="browser-check.zip" download>練習セットをダウンロード</a><p>ファイル名は browser-check.zip です。<br><a href="SHA256.txt">ファイルの照合用の数字を見る</a></p></li>
+<li><h3>右クリックして「すべて展開」</h3>「展開」を押し、開いたフォルダーを使います。</li>
+<li><h3>初回だけ「準備.cmd」を開く</h3>このフォルダー内に操作用ソフト Playwright を入れます。「準備完了」と出るまで待ちます。</li>
+<li><h3>「練習.cmd」を開く</h3>「.cmd」が見えないときは「練習」です。練習中はボタンを押さずに見ていてね。</li>
+</ol>
+<div class="pair"><figure><a href="browser-input.png" target="_blank" rel="noopener"><img loading="lazy" src="browser-input.png" alt="練習用の画面。東京タワーと入力され、右に検索ボタンがある"></a><figcaption>① 日本語で入力　② 検索</figcaption></figure><figure><a href="browser-end.png" target="_blank" rel="noopener"><img loading="lazy" src="browser-end.png" alt="練習ページの最下部に黄色い帯が表示された状態"></a><figcaption>③ 最下部へ　④ 本文を確認</figcaption></figure></div>
+<div class="good">⑤ 画像を保存　→　○ が５つで成功！</div>
+<p>「結果」の中の新しいフォルダーを開きます。<b>結果.txt</b> に５つの丸、<b>page.png</b> に黄色の帯があれば成功です。画像を押すと拡大できます。</p>
+<details><summary>もう一歩。Wikipedia でも試すには？</summary><p>外部サイトへの接続が許可されている場合だけ「追加テスト.cmd」を開きます。日本語版 Wikipedia で「東京タワー」を検索します。記事の見出しと本文を確認し、ページの最下部を保存します。練習用の黄色の帯は出ません。</p></details>
+<p>スマートフォンでも、<a href="practice.html">練習ページ</a>で自分で入力と検索を試せます。自動操作はパソコン用です。</p></section>
+<section id="trouble"><h2>どこで止まりましたか？</h2>
+<div class="alert"><b>安全確認・ログイン・本人確認が出たら停止。</b><br>許可を外したり、別の方法で飛び越えたりせず、必要な操作を本人が確認します。</div>
+<details><summary>Chrome に接続できない</summary><p><code>The browser access host is unavailable</code></p>
+<p>今回の報告では、拡張機能の入れ直しでも解消していません。接続できない原因はまだ特定できていません。</p>
+<p>① サイトの利用が許可されているか確認。② パソコン版 ChatGPT を更新。③ 作業を保存して Chrome を開き直し、右側のパネルと使用中のプロフィールを確認。④ <a href="#chrome">Manage と新しいチャットを確認</a>。続く場合はアプリも再起動してください。</p><p>パソコン版で読めて VS Code で失敗する場合は、使ったアプリ、拡張の版、エラーの文を控えます。個人情報は含めないでください。</p></details>
+<details><summary>④ 本文が見つからない</summary><p>初回の報告では本文を見つけられず、12秒で停止しました。練習セットは見出しを確かめ、記事の段落を複数の場所から探します。別の記事や空の段落は成功に数えません。</p><p>止まったら「結果.txt」の停止位置を確認。記事の代わりに確認画面が出ている場合は、そこで中止します。</p></details>
+<details><summary>タイトルは読めるのに画像が撮れない</summary><p><code>window capture timed out: timed out waiting on channel</code></p><p>報告では Windows 経由の撮影が時間切れになりました。練習で保存するのは Edge のページ内だけです。デスクトップ全体や別のウィンドウの撮影は未解決です。</p></details>
+<details><summary>VS Code で 6.2 までしか出ない</summary><p><a href="check.html#correct">正解画面と見比べる →</a>　「確認だけ.cmd」は Codex の応答を調べる道具です。ブラウザ接続はこのページで別に確認します。</p></details>
+</section>
+<section id="results"><div class="eyebrow">2026年12月15日　／　確認できた範囲</div><h2>練習は成功。実際の出品変更は保留です</h2>
+<p><b>レビューでの結果</b>　テスト用 Chromium で再試行後に５操作成功。起動などを含めて16.29秒。普段の Chrome への直接接続と Windows 経由の撮影は失敗しました。</p>
+<p><b>今回の再テスト</b>　Windows の専用 Edge で練習と Wikipedia の両方が５操作成功。Wikipedia は案内用の待ち時間を含め16.91秒でした。最下部まで残り０ピクセル、画像は 1366 × 641。環境が異なるため速度は比較できません。</p>
+<div class="tip"><b>架空の商品５件で試したこと</b><p>模擬ログインは再起動後も維持。商品名・価格・発送日数を読み、発送日数だけを２件変更して中断。再開後は残り３件だけを変更しました。重複保存は０件で、５件とも元に戻せました。再認証時の保存も０件でした。</p></div>
+<p>これは専用のプログラムによる確認です。Codex・Gemini からの操作、実店舗のログイン維持や一括更新、５台での長時間運転は今回確認していません。実際の商品は変更していません。</p>
+<p>参考　<a href="https://learn.chatgpt.com/docs/chrome-extension">OpenAI 公式の Chrome 接続手順</a>　／　<a href="https://learn.chatgpt.com/docs/browser">内蔵ブラウザの対応環境</a></p></section>
+</main><footer class="row"><a href="./">← 拡張機能の入れ方</a><a href="tabs.html#codex">Codex の使い方</a><a href="#movie">動画に戻る ↑</a></footer>
+<script>
+const size=document.getElementById('size'),v=document.querySelector('video');
+size.onclick=()=>{const b=document.documentElement.classList.toggle('big');size.setAttribute('aria-pressed',b);size.textContent=b?'元の大きさ':'文字を大きく'};
+const chapters=[...document.querySelectorAll('[data-s]')];
+chapters.forEach(b=>b.onclick=async()=>{v.currentTime=Number(b.dataset.s);v.scrollIntoView({block:'center'});try{await v.play()}catch{v.focus()}});
+v.ontimeupdate=()=>{const active=chapters.filter(b=>Number(b.dataset.s)<=v.currentTime).pop();chapters.forEach(b=>b.setAttribute('aria-pressed',String(b===active)))};
+document.getElementById('copy').onclick=async()=>{const el=document.getElementById('ask'),msg=document.getElementById('copymsg');try{await navigator.clipboard.writeText(el.textContent);msg.textContent='コピーしました'}catch{window.getSelection().selectAllChildren(el);msg.textContent='選択した文をコピーしてください'}};
+</script></body></html>
